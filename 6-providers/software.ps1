@@ -6,6 +6,7 @@
 #   3. HKCU Uninstall (programy aktualniho uzivatele)
 # Stejny nazev se ve vysledku objevi jen jednou.
 # Spusteni: powershell -File .\software.ps1
+# Zapocet: viz sekce Zapocet v README.md.
 
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

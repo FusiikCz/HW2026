@@ -1,6 +1,7 @@
 ﻿# Ukol 5 - vsechny tri body pres CIM (Get-CimInstance / Get-CimClass / Set-CimInstance).
 # U uctu je vedle CIM i Get-LocalUser, aby slo oba postupy porovnat.
 # Spusteni: powershell -File .\reseni.ps1
+# Zapocet: viz sekce Zapocet v README.md.
 
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

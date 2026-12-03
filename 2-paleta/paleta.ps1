@@ -2,6 +2,7 @@
 # Tri sloupce: nazev, nazev barvou pisma, nazev na barevnem pozadi.
 # Poradi je [enum]::GetValues([System.ConsoleColor]).
 # Spusteni: powershell -File .\paleta.ps1
+# Zapocet: viz sekce Zapocet v README.md.
 
 $barvy = [enum]::GetValues([System.ConsoleColor])
 foreach ($barva in $barvy) {

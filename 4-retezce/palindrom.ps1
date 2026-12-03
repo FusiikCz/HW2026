@@ -2,6 +2,7 @@
 # Ignoruje mezery, interpunkci, velikost pismen a diakritiku.
 # Spusteni: powershell -File .\palindrom.ps1
 #           powershell -File .\palindrom.ps1 "Jelenovi pivo nelej"
+# Zapocet: viz sekce Zapocet v README.md.
 
 param(
     [Parameter(Position = 0, ValueFromRemainingArguments = $true)]

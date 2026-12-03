@@ -3,6 +3,7 @@
 # Bit 2 (hodnota 2) znamena NumLock. Windows 10/11 si zapnuty NumLock
 # uklada taky jako 2147483648. Kdyz neni zapnuty, skript nastavi hodnotu 2.
 # Spusteni: powershell -File .\numlock.ps1
+# Zapocet: viz sekce Zapocet v README.md.
 
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

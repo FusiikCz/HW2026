@@ -2,6 +2,7 @@
 # Vytvori je, zalohuje do JSON a XML, smaze, obnovi z JSON,
 # znovu smaze a obnovi z XML.
 # Spusteni: powershell -File .\aliasy.ps1
+# Zapocet: viz sekce Zapocet v README.md.
 
 $ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8

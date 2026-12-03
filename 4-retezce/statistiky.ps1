@@ -3,6 +3,7 @@
 #
 #   powershell -File .\statistiky.ps1 "Jelenovi pivo nelej"
 #   powershell -File .\statistiky.ps1
+# Zapocet: viz sekce Zapocet v README.md.
 
 param(
     [Parameter(Position = 0, ValueFromRemainingArguments = $true)]

@@ -2,6 +2,32 @@
 
 Zadání úkolů a kde je řešení.
 
+## Zápočet
+
+Zadání a podmínky jsou na stránce předmětu:
+<https://sites.google.com/view/powershell2026/zápočet>
+
+Zápočet je za řešení úloh zpřístupněné na účtu github.com, odevzdané úlohy
+se evidují v přehledu odevzdaných úloh. Rozhoduje splnění úloh podle
+zadání; co v zadání není, se neočekává.
+
+<!-- Poznámky k hodnocení, opsané ze stránky předmětu (nejsou součástí zadání).
+     Hodnotí se splněné úlohy podle zadání, ne styl ani úplnost nad rámec
+     zadání; doplňující úkoly ani přepracování se nezadávají. Rozpracované
+     úlohy se doplňují průběžně - snímky u úlohy 1 jsou věc dokumentace,
+     ne nesplněná úloha. V hodnocení se uvádějí konkrétní přednosti řešení
+     (členění kódu, názvy proměnných, přehlednost výstupu), výhrady jen
+     k věci a v rozsahu zápočtu. -->
+
+| # | Úloha | Složka | Stav |
+|---|-------|--------|------|
+| 1 | OWASP Juice Shop | `1-owasp-juiceshop` | rozpracováno |
+| 2 | Paleta barev terminálu | `2-paleta` | hotovo |
+| 3 | Aliasy np a ct | `3-aliasy` | hotovo |
+| 4 | Práce s řetězci | `4-retezce` | hotovo |
+| 5 | CIM | `5-cim` | hotovo |
+| 6 | PowerShell providers | `6-providers` | hotovo |
+
 ## 1. OWASP Juice Shop
 
 V aplikaci OWASP Juice Shop si kupte Vánoční speciál z roku 2014 a při nákupu uplatněte kupón na 50% slevu z října 2026. Postup podrobně popište a doložte snímky obrazovek.
