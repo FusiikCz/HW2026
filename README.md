@@ -27,6 +27,7 @@ zadání; co v zadání není, se neočekává.
 | 4 | Práce s řetězci | `4-retezce` | hotovo |
 | 5 | CIM | `5-cim` | hotovo |
 | 6 | PowerShell providers | `6-providers` | hotovo |
+| 7 | Prohlížeč adresářů | `7-adresare` | hotovo |
 
 ## 1. OWASP Juice Shop
 
@@ -126,3 +127,17 @@ powershell -File .\6-providers\numlock.ps1
 ```
 
 Čte `HKEY_USERS\.DEFAULT\Control Panel\Keyboard\InitialKeyboardIndicators`. Hodnota 2 i 2147483648 znamená zapnutý NumLock. Když je vypnutý, skript nastaví 2.
+
+## 7. Prohlížeč adresářů
+
+Vytvořte v PowerShellu konzolovou aplikaci pro procházení adresářové struktury. Po spuštění program zobrazí aktuální cestu k adresáři. Vypíše základní informace o jeho obsahu: počet souborů, velikost nejmenšího souboru, velikost největšího souboru. Vypíše očíslovaný seznam podadresářů.
+
+Ovládání: zadáním čísla uživatel vstoupí do vybraného podadresáře. Klávesa U přejde o jednu úroveň výše. Klávesa Q program ukončí.
+
+Složka: `7-adresare`
+
+```powershell
+powershell -File .\7-adresare\prohlizec.ps1
+```
+
+Startuje v aktuálním adresáři. Číslo se potvrzuje Enterem. U a Q v konzoli platí hned po stisku. Počítají se jen soubory přímo v adresáři, ne v podadresářích.
